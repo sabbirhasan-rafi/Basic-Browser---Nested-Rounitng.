@@ -1,0 +1,104 @@
+@import "tailwindcss";
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  background-color: #111;
+  height: 100%;
+  width: 100%;
+  color: aliceblue;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.navbar {
+  display: flex;
+  background: #0472a5;
+  justify-content: space-between;
+  padding: 20px 30px;
+}
+.navbar h1 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.navbar h1 span {
+  color: rgb(151, 252, 0);
+}
+.links {
+  display: flex;
+  gap: 30px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  margin-right: 100px;
+}
+.hPage,
+.aPage,
+.cPage,
+.nPage,
+.pPage,
+.mPage,
+.wPage,
+.kPage {
+  display: flex;
+  background: #1b2a48;
+  width: 100%;
+  height: 93vh;
+  justify-content: center;
+  align-items: center;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 80px;
+}
+.aPage {
+  background: #2b2921;
+}
+.cPage {
+  background: #a55423;
+}
+.nPage {
+  background: #c94e02;
+}
+.pPage {
+  background: #b99400;
+  height: 83vh;
+}
+.kPage {
+  background: #b13800;
+  height: 83vh;
+}
+.mPage {
+  background: #00143a;
+  height: 83vh;
+}
+.wPage {
+  background: #7e005e;
+  height: 83vh;
+}
+.shopSection {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 24px 0;
+}
+.shopSection .lnk {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 30px;
+}
